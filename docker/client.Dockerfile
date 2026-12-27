@@ -12,7 +12,7 @@ ENV NODE_ENV=production
 RUN npm run build
 
 # Minimal image to hold the built files
-FROM alpine:3.21
+FROM alpine:3.25
 
 COPY --from=builder /app/dist/PositionManager/browser /srv
 
